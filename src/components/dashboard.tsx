@@ -366,7 +366,7 @@ export function Dashboard() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1 text-emerald-500 dark:text-emerald-400 hover:text-emerald-600 dark:hover:text-emerald-300 transition-colors"
         >
-          <Heart className="w-3.5 h-3.5" /> Support an orphan
+          <Heart className="w-3.5 h-3.5" fill="currentColor" /> Support an orphan
         </a>
       </footer>
 
