@@ -360,10 +360,10 @@ export function Dashboard() {
           <Cloud className="w-3 h-3" /> Expense Tracker &middot; Data synced to cloud &middot; Works on all devices
         </p>
         <a
-          href="https://edhi.org/donate/"
+          href="https://www.sos.org.pk/PersonForm"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 text-rose-500 dark:text-rose-400 hover:text-rose-600 dark:hover:text-rose-300 transition-colors"
+          className="inline-flex items-center gap-1 text-emerald-500 dark:text-emerald-400 hover:text-emerald-600 dark:hover:text-emerald-300 transition-colors"
         >
           <span className="text-sm">&#10084;</span> Support an orphan in Pakistan
         </a>
