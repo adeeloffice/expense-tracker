@@ -365,7 +365,7 @@ export function Dashboard() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1 text-emerald-500 dark:text-emerald-400 hover:text-emerald-600 dark:hover:text-emerald-300 transition-colors"
         >
-          <span className="text-sm">&#10084;</span> Support an orphan in Pakistan
+          <span className="text-sm">&#10084;</span> Support an orphan
         </a>
       </footer>
 
