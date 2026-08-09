@@ -355,10 +355,18 @@ export function Dashboard() {
       </main>
 
       {/* Footer */}
-      <footer className="mt-auto border-t py-4 text-center text-xs text-muted-foreground">
+      <footer className="mt-auto border-t py-4 text-center text-xs text-muted-foreground space-y-1">
         <p className="flex items-center justify-center gap-1">
           <Cloud className="w-3 h-3" /> Expense Tracker &middot; Data synced to cloud &middot; Works on all devices
         </p>
+        <a
+          href="https://edhi.org/donate/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1 text-rose-500 dark:text-rose-400 hover:text-rose-600 dark:hover:text-rose-300 transition-colors"
+        >
+          <span className="text-sm">&#10084;</span> Support an orphan in Pakistan
+        </a>
       </footer>
 
       {/* Dialogs */}
